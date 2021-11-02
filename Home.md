@@ -13,6 +13,7 @@ Welcome to the wordpress-to-github wiki!
   * An Amazon Lambda Function
   * A GitHub action (Live download without commits?)
   * Node.JS code running on a developer workstation
+  * A freaking website.  (Content as a zip file)
 
 ## Priorities
 
