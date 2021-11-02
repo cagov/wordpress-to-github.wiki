@@ -24,9 +24,12 @@ Getting the project ready for future development.
 1. Build testing.
 1. Modules for shared components (Slack, GitHub, WordPress).
 
-## Phase next?
+## Phase beyond?
 
-* Build watching with Slack? (Checks)
+### Build watching with Slack?
+GitHub Checks, look in the Slack output for commits and update if commit checks fail.
+### Local folder output?
+Put output to a folder instead of GitHub commits.  Useful for GitHub actions.  GitHub free mode could help with preview-mode.
 
 
 
